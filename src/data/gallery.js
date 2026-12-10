@@ -1,4 +1,3 @@
-// Photos live in /public/img. Save your own pictures using the SAME file names (replace the placeholders).
 export const categories = ['All', 'APC Friends', 'APC Strings', 'Family'];
 
 export const photos = [
@@ -8,4 +7,5 @@ export const photos = [
   { id: 4, category: 'APC Strings', src: './img/apc-strings-2.jpg', alt: 'Another APC Strings guitar photo', caption: 'APC Strings 2' },
   { id: 5, category: 'Family', src: './img/family-1.jpg', alt: 'Photo with my family', caption: 'Family 1' },
   { id: 6, category: 'Family', src: './img/family-2.jpg', alt: 'Another photo with my family', caption: 'Family 2' },
+  { id: 7, category: 'Family', src: './img/My-Partner.jpg', alt: 'Photo with my partner', caption: 'My Partner' },
 ];

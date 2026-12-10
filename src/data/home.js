@@ -8,7 +8,7 @@ export const homeSections = [
     ],
   },
   {
-    title: 'APC Strings', text: 'Guitar practice and the songs I play.', layout: 'landscape',
+    title: 'APC Strings', text: 'My journey as a member of the APC Strings.', layout: 'landscape',
     images: [
       { src: './img/apc-strings-1.jpg', alt: 'APC Strings guitar photo' },
       { src: './img/apc-strings-2.jpg', alt: 'Another APC Strings guitar photo' },
@@ -19,6 +19,7 @@ export const homeSections = [
     images: [
       { src: './img/family-1.jpg', alt: 'Photo with my family' },
       { src: './img/family-2.jpg', alt: 'Another photo with my family' },
+      { src: './img/My-Partner.jpg', alt: 'Photo with my partner' },
     ],
   },
 ];
